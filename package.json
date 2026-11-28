@@ -15,7 +15,6 @@
     "@astrojs/react": "5.0.5",
     "@astrojs/rss": "4.0.18",
     "@astrojs/sitemap": "3.7.2",
-    "@astrojs/vercel": "10.0.7",
     "@base-ui/react": "1.5.0",
     "@nanostores/query": "0.3.4",
     "@nanostores/react": "1.1.0",
@@ -44,7 +43,8 @@
     "@astrojs/check": "0.9.9",
     "prettier-plugin-astro": "0.14.1",
     "prettier-plugin-tailwindcss": "0.8.0",
-    "typescript": "6.0.3"
+    "typescript": "6.0.3",
+    "wrangler": "4.166.0"
   },
   "packageManager": "pnpm@10.33.0"
 }

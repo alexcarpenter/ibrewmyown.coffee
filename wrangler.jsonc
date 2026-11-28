@@ -1,0 +1,12 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ibrewmyown-coffee",
+  "compatibility_date": "2026-11-26",
+  "workers_dev": true,
+  "routes": [{ "pattern": "ibrewmyown.coffee", "custom_domain": true }],
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+  },
+}
