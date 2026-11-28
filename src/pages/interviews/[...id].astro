@@ -155,7 +155,7 @@ const galleryWithProducts = interview.data.gallery
       {
         previous ? (
           <a
-            href={`/interviews/${getSlugFromId(previous.id)}`}
+            href={`/interviews/${getSlugFromId(previous.id)}/`}
             class="flex items-center gap-x-5 flex-1"
           >
             <Image
@@ -177,7 +177,7 @@ const galleryWithProducts = interview.data.gallery
       {
         next ? (
           <a
-            href={`/interviews/${getSlugFromId(next.id)}`}
+            href={`/interviews/${getSlugFromId(next.id)}/`}
             class="flex items-center gap-x-5 flex-1 justify-end"
           >
             <span class="text-sm font-medium">

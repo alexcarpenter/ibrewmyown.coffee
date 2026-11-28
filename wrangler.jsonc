@@ -2,11 +2,11 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "ibrewmyown-coffee",
   "compatibility_date": "2026-11-26",
-  "workers_dev": true,
+  "workers_dev": false,
   "routes": [{ "pattern": "ibrewmyown.coffee/*", "zone_name": "ibrewmyown.coffee" }],
   "assets": {
     "directory": "./dist",
-    "html_handling": "drop-trailing-slash",
+    "html_handling": "force-trailing-slash",
     "not_found_handling": "404-page",
   },
 }

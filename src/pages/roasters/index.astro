@@ -44,7 +44,7 @@ const meta = {
                     <tr class="border-t border-black/10 first:border-solid first:border-t-2">
                       {i === 0 ? (
                         <td rowspan={roasters.length} class="font-medium">
-                          <a href={`/roasters/${slugify(state)}`}>{state}</a>
+                          <a href={`/roasters/${slugify(state)}/`}>{state}</a>
                         </td>
                       ) : null}
                       <td>{roaster.name}</td>
