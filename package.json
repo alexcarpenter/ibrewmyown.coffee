@@ -14,7 +14,7 @@
     "@astrojs/mdx": "5.0.6",
     "@astrojs/react": "5.0.5",
     "@astrojs/rss": "4.0.18",
-    "@astrojs/sitemap": "3.7.6",
+    "@astrojs/sitemap": "3.7.7",
     "@base-ui/react": "1.9.0",
     "@nanostores/query": "0.3.4",
     "@nanostores/react": "1.1.0",
